@@ -195,3 +195,5 @@ Created by Simon Moscrop. Free software under the GNU AGPL v3; see [LICENSE](LIC
 `Source/PCD/RebirthDist.h` is a port of OpenRB-338's distortion, copyright (C) 2026 the
 OpenRB-338 authors, under the GNU GPL v3, which section 13 of each licence lets it be
 combined with.
+
+An ALG SOFTWARE® project.
